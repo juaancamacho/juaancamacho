@@ -1,68 +1,86 @@
-<h1 align="center">Hey there! I'm Juan Antonio Camacho <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"></h1>
-<h2 align="center">Computer Engineering Student</h2>
 
-### 👨🏻‍💻 &nbsp;About Me
+<h1 align="center">Hi, I'm Juan Antonio Camacho 👋</h1>
 
-I'm a Computer Engineering major. I am furthering my education at Universidad de Cádiz. I love web programming, I have knowledge of both front-end and back-end development. I love learning and creating something new, creative and productive.
-
-- 🌱 I’m currently learning ...
-    -Python
-    -Node.js
-    -JavaScript
-- 👯 I’m looking forward to collaborate on open source projects.
-- 💡 I like to explore new technologies and learn new things.
-- 💬 Ask me anything, I'll be happy to help you if I can or we can talk.
-- 🕛 In my free time I like spend time with my people and lifting some weights.
-- 📫 Reach out to me at: juanantoniocamachodominguez@gmail.com
-
-<h2 align="left" >My Skills Include</h2>
-
-
-
-### 🛠 &nbsp;Tech Stack
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
-
-  ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-  ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-  ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-  ![PYTHON](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-  ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
-  ![REACT](https://img.shields.io/badge/React-338dff?style=for-the-badge&logo=react&logoColor=white)&nbsp;
-
-  ### 🗃 &nbsp;Databases
-  
-  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-  ![POSTGRESQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-
-  ### 🧰 &nbsp;Other Tools 
-  
-  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-  ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-  ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)&nbsp;
-  ![POSTMAN](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
-
-### <h2>⚙️ Github stats:</h2> 
+<h3 align="center">
+  Computer Engineering Student | Aspiring Software Developer
+</h3>
 
 <p align="center">
-  <a href="https://github.com/juaancamacho">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MedinaPedroDev&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <a href="mailto:juanantoniocamachodominguez@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-blue?style=flat-square&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/juaancamacho">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MedinaPedroDev&layout=compact&langs_count=8&theme=algolia"/>
+    <img src="https://img.shields.io/badge/GitHub-juaancamacho-181717?style=flat-square&logo=github" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://github.com/MedinaPedroDev/MedinaPedroDev/raw/output/github-contribution-grid-snake-dark.svg" alt="snake"></center>
+---
+
+### 👨‍💻 About Me
+
+I'm a Computer Engineering student at the **University of Cádiz (UCA)**, currently completing my degree.
+
+I'm interested in software development, backend engineering and database systems. I enjoy solving problems, learning new technologies and building practical applications.
+
+I'm currently looking for an internship opportunity where I can apply my technical knowledge, gain professional experience and contribute to real-world projects.
+
+- 🎓 Computer Engineering student at the University of Cádiz.
+- 💻 Interested in software development and backend technologies.
+- 🌱 Continuously learning and improving my programming skills.
+- 📍 Based in Cádiz, Spain.
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Programming Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
 </p>
 
-### 🤝🏻 &nbsp;Connect with Me
-<!--
-<p align="center">
-<a href="https://www.linkedin.com/in/pedro-medina-a746a4354/"><img src="https://img.shields.io/badge/-Linkedin-0077B5.svg?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:medinacamacho27@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/pedromedina_18/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/profile.php?id=100009057373959"><img src="https://img.shields.io/badge/-Facebook-1877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
+**Web Development**
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
+**Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
+
+**Tools & Systems**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+
+---
+
+### 🌍 Languages
+
+- Spanish: Native
+- English: B2 Cambridge · C1 in progress
+
+---
+
+### 📫 Contact
+
+- Email: juanantoniocamachodominguez@gmail.com
+- GitHub: [@juaancamacho](https://github.com/juaancamacho)
